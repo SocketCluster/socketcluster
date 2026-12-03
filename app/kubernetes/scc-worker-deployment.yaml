@@ -15,7 +15,7 @@ spec:
       containers:
         -
           name: scc-worker
-          image: 'socketcluster/socketcluster:v21.0.0'
+          image: 'socketcluster/socketcluster:v21.1.0'
           ports:
             -
               name: scc-worker

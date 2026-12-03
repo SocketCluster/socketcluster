@@ -15,7 +15,7 @@ spec:
       containers:
         -
           name: scc-state
-          image: 'socketcluster/scc-state:v11.0.0'
+          image: 'socketcluster/scc-state:v11.1.0'
           ports:
             -
               name: scc-state

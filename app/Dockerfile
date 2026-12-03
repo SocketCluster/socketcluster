@@ -1,7 +1,7 @@
-FROM node:18.15.0-slim
+FROM node:24.23.0-slim
 
 LABEL maintainer="Jonathan Gros-Dubois"
-LABEL version="21.0.1"
+LABEL version="21.1.0"
 LABEL description="Docker file for SocketCluster with support for clustering."
 
 RUN mkdir -p /usr/src/
